@@ -1,5 +1,7 @@
 # tanstack-react-modules
 
+**Deprecated** Merged with https://github.com/kibertoad/modular-react, use that instead
+
 Plug-and-play modular framework for React. Build frontend features as independent npm packages, compose them into a running application via a typed module registry.
 
 **Stack:** React 19 (React Compiler) + TanStack Router + Vite 8 + Zustand
