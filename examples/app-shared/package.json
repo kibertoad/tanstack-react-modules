@@ -21,7 +21,7 @@
     "@tanstack/router-core": "^1.168.7",
     "@types/react": "^19.0.0",
     "react": "^19.0.0",
-    "typescript": "^6.0.2",
+    "typescript": "^6.0.3",
     "zustand": "^5.0.0"
   },
   "peerDependencies": {
